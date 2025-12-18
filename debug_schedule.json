@@ -1,0 +1,624 @@
+{
+  "startDate": "2025-12-18T00:00:00Z",
+  "endDate": "2025-12-24T00:00:00Z",
+  "group": {
+    "id": 115,
+    "name": "01-23.ИСИП.ОД.9, 01-24.ИСИП.ОФ.11-РНД"
+  },
+  "bells": [
+    {
+      "weekday": 1,
+      "lesson": 1,
+      "startTime": "09:00",
+      "endTime": "10:30",
+      "startTimeMin": 540,
+      "endTimeMin": 630,
+      "gridId": 31016,
+      "scheduleId": 93,
+      "publication": null
+    },
+    {
+      "weekday": 1,
+      "lesson": 2,
+      "startTime": "10:40",
+      "endTime": "12:10",
+      "startTimeMin": 640,
+      "endTimeMin": 730,
+      "gridId": 31016,
+      "scheduleId": 93,
+      "publication": null
+    },
+    {
+      "weekday": 1,
+      "lesson": 3,
+      "startTime": "12:40",
+      "endTime": "14:10",
+      "startTimeMin": 760,
+      "endTimeMin": 850,
+      "gridId": 31016,
+      "scheduleId": 93,
+      "publication": null
+    },
+    {
+      "weekday": 1,
+      "lesson": 4,
+      "startTime": "14:20",
+      "endTime": "15:50",
+      "startTimeMin": 860,
+      "endTimeMin": 950,
+      "gridId": 31016,
+      "scheduleId": 93,
+      "publication": null
+    },
+    {
+      "weekday": 1,
+      "lesson": 5,
+      "startTime": "16:00",
+      "endTime": "17:30",
+      "startTimeMin": 960,
+      "endTimeMin": 1050,
+      "gridId": 31016,
+      "scheduleId": 93,
+      "publication": null
+    },
+    {
+      "weekday": 1,
+      "lesson": 6,
+      "startTime": "17:35",
+      "endTime": "19:05",
+      "startTimeMin": 1055,
+      "endTimeMin": 1145,
+      "gridId": 31016,
+      "scheduleId": 93,
+      "publication": null
+    },
+    {
+      "weekday": 1,
+      "lesson": 7,
+      "startTime": "19:05",
+      "endTime": "20:35",
+      "startTimeMin": 1145,
+      "endTimeMin": 1235,
+      "gridId": 31016,
+      "scheduleId": 93,
+      "publication": null
+    },
+    {
+      "weekday": 1,
+      "lesson": 8,
+      "startTime": "20:40",
+      "endTime": "22:10",
+      "startTimeMin": 1240,
+      "endTimeMin": 1330,
+      "gridId": 31016,
+      "scheduleId": 93,
+      "publication": null
+    },
+    {
+      "weekday": 2,
+      "lesson": 1,
+      "startTime": "09:00",
+      "endTime": "10:30",
+      "startTimeMin": 540,
+      "endTimeMin": 630,
+      "gridId": 31016,
+      "scheduleId": 93,
+      "publication": null
+    },
+    {
+      "weekday": 2,
+      "lesson": 2,
+      "startTime": "10:40",
+      "endTime": "12:10",
+      "startTimeMin": 640,
+      "endTimeMin": 730,
+      "gridId": 31016,
+      "scheduleId": 93,
+      "publication": null
+    },
+    {
+      "weekday": 2,
+      "lesson": 3,
+      "startTime": "12:40",
+      "endTime": "14:10",
+      "startTimeMin": 760,
+      "endTimeMin": 850,
+      "gridId": 31016,
+      "scheduleId": 93,
+      "publication": null
+    },
+    {
+      "weekday": 2,
+      "lesson": 4,
+      "startTime": "14:20",
+      "endTime": "15:50",
+      "startTimeMin": 860,
+      "endTimeMin": 950,
+      "gridId": 31016,
+      "scheduleId": 93,
+      "publication": null
+    },
+    {
+      "weekday": 2,
+      "lesson": 5,
+      "startTime": "16:00",
+      "endTime": "17:30",
+      "startTimeMin": 960,
+      "endTimeMin": 1050,
+      "gridId": 31016,
+      "scheduleId": 93,
+      "publication": null
+    },
+    {
+      "weekday": 2,
+      "lesson": 6,
+      "startTime": "17:35",
+      "endTime": "19:05",
+      "startTimeMin": 1055,
+      "endTimeMin": 1145,
+      "gridId": 31016,
+      "scheduleId": 93,
+      "publication": null
+    },
+    {
+      "weekday": 2,
+      "lesson": 7,
+      "startTime": "19:05",
+      "endTime": "20:35",
+      "startTimeMin": 1145,
+      "endTimeMin": 1235,
+      "gridId": 31016,
+      "scheduleId": 93,
+      "publication": null
+    },
+    {
+      "weekday": 2,
+      "lesson": 8,
+      "startTime": "20:40",
+      "endTime": "22:10",
+      "startTimeMin": 1240,
+      "endTimeMin": 1330,
+      "gridId": 31016,
+      "scheduleId": 93,
+      "publication": null
+    },
+    {
+      "weekday": 3,
+      "lesson": 1,
+      "startTime": "09:00",
+      "endTime": "10:30",
+      "startTimeMin": 540,
+      "endTimeMin": 630,
+      "gridId": 31016,
+      "scheduleId": 93,
+      "publication": null
+    },
+    {
+      "weekday": 3,
+      "lesson": 2,
+      "startTime": "10:40",
+      "endTime": "12:10",
+      "startTimeMin": 640,
+      "endTimeMin": 730,
+      "gridId": 31016,
+      "scheduleId": 93,
+      "publication": null
+    },
+    {
+      "weekday": 3,
+      "lesson": 3,
+      "startTime": "12:40",
+      "endTime": "14:10",
+      "startTimeMin": 760,
+      "endTimeMin": 850,
+      "gridId": 31016,
+      "scheduleId": 93,
+      "publication": null
+    },
+    {
+      "weekday": 3,
+      "lesson": 4,
+      "startTime": "14:20",
+      "endTime": "15:50",
+      "startTimeMin": 860,
+      "endTimeMin": 950,
+      "gridId": 31016,
+      "scheduleId": 93,
+      "publication": null
+    },
+    {
+      "weekday": 3,
+      "lesson": 5,
+      "startTime": "16:00",
+      "endTime": "17:30",
+      "startTimeMin": 960,
+      "endTimeMin": 1050,
+      "gridId": 31016,
+      "scheduleId": 93,
+      "publication": null
+    },
+    {
+      "weekday": 3,
+      "lesson": 6,
+      "startTime": "17:35",
+      "endTime": "19:05",
+      "startTimeMin": 1055,
+      "endTimeMin": 1145,
+      "gridId": 31016,
+      "scheduleId": 93,
+      "publication": null
+    },
+    {
+      "weekday": 3,
+      "lesson": 7,
+      "startTime": "19:05",
+      "endTime": "20:35",
+      "startTimeMin": 1145,
+      "endTimeMin": 1235,
+      "gridId": 31016,
+      "scheduleId": 93,
+      "publication": null
+    },
+    {
+      "weekday": 3,
+      "lesson": 8,
+      "startTime": "20:40",
+      "endTime": "22:10",
+      "startTimeMin": 1240,
+      "endTimeMin": 1330,
+      "gridId": 31016,
+      "scheduleId": 93,
+      "publication": null
+    },
+    {
+      "weekday": 4,
+      "lesson": 1,
+      "startTime": "09:00",
+      "endTime": "10:30",
+      "startTimeMin": 540,
+      "endTimeMin": 630,
+      "gridId": 31016,
+      "scheduleId": 93,
+      "publication": null
+    },
+    {
+      "weekday": 4,
+      "lesson": 2,
+      "startTime": "10:40",
+      "endTime": "12:10",
+      "startTimeMin": 640,
+      "endTimeMin": 730,
+      "gridId": 31016,
+      "scheduleId": 93,
+      "publication": null
+    },
+    {
+      "weekday": 4,
+      "lesson": 3,
+      "startTime": "12:40",
+      "endTime": "14:10",
+      "startTimeMin": 760,
+      "endTimeMin": 850,
+      "gridId": 31016,
+      "scheduleId": 93,
+      "publication": null
+    },
+    {
+      "weekday": 4,
+      "lesson": 4,
+      "startTime": "14:20",
+      "endTime": "15:50",
+      "startTimeMin": 860,
+      "endTimeMin": 950,
+      "gridId": 31016,
+      "scheduleId": 93,
+      "publication": null
+    },
+    {
+      "weekday": 4,
+      "lesson": 5,
+      "startTime": "16:00",
+      "endTime": "17:30",
+      "startTimeMin": 960,
+      "endTimeMin": 1050,
+      "gridId": 31016,
+      "scheduleId": 93,
+      "publication": null
+    },
+    {
+      "weekday": 4,
+      "lesson": 6,
+      "startTime": "17:35",
+      "endTime": "19:05",
+      "startTimeMin": 1055,
+      "endTimeMin": 1145,
+      "gridId": 31016,
+      "scheduleId": 93,
+      "publication": null
+    },
+    {
+      "weekday": 4,
+      "lesson": 7,
+      "startTime": "19:05",
+      "endTime": "20:35",
+      "startTimeMin": 1145,
+      "endTimeMin": 1235,
+      "gridId": 31016,
+      "scheduleId": 93,
+      "publication": null
+    },
+    {
+      "weekday": 4,
+      "lesson": 8,
+      "startTime": "20:40",
+      "endTime": "22:10",
+      "startTimeMin": 1240,
+      "endTimeMin": 1330,
+      "gridId": 31016,
+      "scheduleId": 93,
+      "publication": null
+    },
+    {
+      "weekday": 5,
+      "lesson": 1,
+      "startTime": "09:00",
+      "endTime": "10:30",
+      "startTimeMin": 540,
+      "endTimeMin": 630,
+      "gridId": 31016,
+      "scheduleId": 93,
+      "publication": null
+    },
+    {
+      "weekday": 5,
+      "lesson": 2,
+      "startTime": "10:40",
+      "endTime": "12:10",
+      "startTimeMin": 640,
+      "endTimeMin": 730,
+      "gridId": 31016,
+      "scheduleId": 93,
+      "publication": null
+    },
+    {
+      "weekday": 5,
+      "lesson": 3,
+      "startTime": "12:40",
+      "endTime": "14:10",
+      "startTimeMin": 760,
+      "endTimeMin": 850,
+      "gridId": 31016,
+      "scheduleId": 93,
+      "publication": null
+    },
+    {
+      "weekday": 5,
+      "lesson": 4,
+      "startTime": "14:20",
+      "endTime": "15:50",
+      "startTimeMin": 860,
+      "endTimeMin": 950,
+      "gridId": 31016,
+      "scheduleId": 93,
+      "publication": null
+    },
+    {
+      "weekday": 5,
+      "lesson": 5,
+      "startTime": "16:00",
+      "endTime": "17:30",
+      "startTimeMin": 960,
+      "endTimeMin": 1050,
+      "gridId": 31016,
+      "scheduleId": 93,
+      "publication": null
+    },
+    {
+      "weekday": 5,
+      "lesson": 6,
+      "startTime": "17:35",
+      "endTime": "19:05",
+      "startTimeMin": 1055,
+      "endTimeMin": 1145,
+      "gridId": 31016,
+      "scheduleId": 93,
+      "publication": null
+    },
+    {
+      "weekday": 5,
+      "lesson": 7,
+      "startTime": "19:05",
+      "endTime": "20:35",
+      "startTimeMin": 1145,
+      "endTimeMin": 1235,
+      "gridId": 31016,
+      "scheduleId": 93,
+      "publication": null
+    },
+    {
+      "weekday": 5,
+      "lesson": 8,
+      "startTime": "20:40",
+      "endTime": "22:10",
+      "startTimeMin": 1240,
+      "endTimeMin": 1330,
+      "gridId": 31016,
+      "scheduleId": 93,
+      "publication": null
+    }
+  ],
+  "lessons": [
+    {
+      "id": "16ca504a-a66d-45bc-9752-6940e2ad959b",
+      "weekday": 4,
+      "lesson": 6,
+      "startTime": "17:35",
+      "endTime": "19:05",
+      "startTimeMin": 1055,
+      "endTimeMin": 1145,
+      "unionGroups": [
+        {
+          "id": "352e466f-b42c-476c-af3b-f4a995402ccf",
+          "group": {
+            "id": 16,
+            "name": "01-24.ИСИП.ОД.11, 15.ИСИП.24.ОФ.С.3.ХК.Д"
+          },
+          "subgroup": null,
+          "divisionId": null,
+          "countDivisions": null
+        },
+        {
+          "id": "e4780858-1bca-4561-bcee-faa135e689c2",
+          "group": {
+            "id": 115,
+            "name": "01-23.ИСИП.ОД.9, 01-24.ИСИП.ОФ.11-РНД"
+          },
+          "subgroup": null,
+          "divisionId": null,
+          "countDivisions": null
+        }
+      ],
+      "teachers": [
+        {
+          "id": 120,
+          "fio": "Трясцын А.Ю.",
+          "position": null,
+          "lessons": null,
+          "publication": null
+        }
+      ],
+      "typeLesson": null,
+      "subject": {
+        "id": 152,
+        "name": "Численные методы",
+        "infoUrl": null,
+        "publication": null
+      },
+      "cabinet": null
+    },
+    {
+      "id": "6436dabb-4f3c-4b27-9247-8671f1d02c62",
+      "weekday": 4,
+      "lesson": 4,
+      "startTime": "14:20",
+      "endTime": "15:50",
+      "startTimeMin": 860,
+      "endTimeMin": 950,
+      "unionGroups": [
+        {
+          "id": "e5e56c05-1a21-47e2-a4c3-d21eba359a35",
+          "group": {
+            "id": 115,
+            "name": "01-23.ИСИП.ОД.9, 01-24.ИСИП.ОФ.11-РНД"
+          },
+          "subgroup": null,
+          "divisionId": null,
+          "countDivisions": null
+        }
+      ],
+      "teachers": [
+        {
+          "id": 171,
+          "fio": "Солодов М.М.",
+          "position": null,
+          "lessons": null,
+          "publication": null
+        }
+      ],
+      "typeLesson": null,
+      "subject": {
+        "id": 154,
+        "name": "Основы проектирования баз данных",
+        "infoUrl": null,
+        "publication": null
+      },
+      "cabinet": null
+    },
+    {
+      "id": "88cb15e2-5046-40d6-9d14-8266c87fd7f4",
+      "weekday": 4,
+      "lesson": 5,
+      "startTime": "16:00",
+      "endTime": "17:30",
+      "startTimeMin": 960,
+      "endTimeMin": 1050,
+      "unionGroups": [
+        {
+          "id": "242c6c46-7a97-4749-9338-93c4a9276367",
+          "group": {
+            "id": 115,
+            "name": "01-23.ИСИП.ОД.9, 01-24.ИСИП.ОФ.11-РНД"
+          },
+          "subgroup": null,
+          "divisionId": null,
+          "countDivisions": null
+        },
+        {
+          "id": "2552f2a9-2017-415c-ada4-b50487a7cf86",
+          "group": {
+            "id": 16,
+            "name": "01-24.ИСИП.ОД.11, 15.ИСИП.24.ОФ.С.3.ХК.Д"
+          },
+          "subgroup": null,
+          "divisionId": null,
+          "countDivisions": null
+        }
+      ],
+      "teachers": [
+        {
+          "id": 120,
+          "fio": "Трясцын А.Ю.",
+          "position": null,
+          "lessons": null,
+          "publication": null
+        }
+      ],
+      "typeLesson": null,
+      "subject": {
+        "id": 152,
+        "name": "Численные методы",
+        "infoUrl": null,
+        "publication": null
+      },
+      "cabinet": null
+    },
+    {
+      "id": "8bf4250d-740e-448c-ac03-23c5bafd61d8",
+      "weekday": 4,
+      "lesson": 3,
+      "startTime": "12:40",
+      "endTime": "14:10",
+      "startTimeMin": 760,
+      "endTimeMin": 850,
+      "unionGroups": [
+        {
+          "id": "3c5e180c-9a36-4a17-bdb4-0f6201a37e93",
+          "group": {
+            "id": 115,
+            "name": "01-23.ИСИП.ОД.9, 01-24.ИСИП.ОФ.11-РНД"
+          },
+          "subgroup": null,
+          "divisionId": null,
+          "countDivisions": null
+        }
+      ],
+      "teachers": [
+        {
+          "id": 171,
+          "fio": "Солодов М.М.",
+          "position": null,
+          "lessons": null,
+          "publication": null
+        }
+      ],
+      "typeLesson": null,
+      "subject": {
+        "id": 154,
+        "name": "Основы проектирования баз данных",
+        "infoUrl": null,
+        "publication": null
+      },
+      "cabinet": null
+    }
+  ]
+}
